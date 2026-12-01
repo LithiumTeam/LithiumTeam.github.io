@@ -360,6 +360,44 @@ footer p {
     width: 90%;
 }
 
+.live {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #22c55e;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.live-circle {
+    width: 9px;
+    height: 9px;
+    background: #22c55e;
+    border-radius: 50%;
+    position: relative;
+}
+
+.live-circle::after {
+    content: "";
+    position: absolute;
+    inset: -4px;
+    border: 2px solid #22c55e;
+    border-radius: 50%;
+    animation: live-pulse 1.5s ease-out infinite;
+}
+
+@keyframes live-pulse {
+    0% {
+        transform: scale(0.8);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(2);
+        opacity: 0;
+    }
+}
+
 @media (max-width: 736px) {
     .team-members {
         grid-template-columns: repeat(2, 180px);
