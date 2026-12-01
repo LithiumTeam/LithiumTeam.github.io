@@ -56,12 +56,14 @@ const getCommit = async () => {
 
             if (element) {
                 element.textContent = commit.project;
+                element.dataset.filled = "true";
             }
 
             const commitElement = commitData[index];
 
             if (commitElement) {
                 commitElement.textContent = commit.message.split('\n')[0] || '—';
+                commitElement.dataset.filled = "true";
             }
         });
 
