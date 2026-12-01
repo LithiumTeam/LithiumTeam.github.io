@@ -37,6 +37,8 @@
     --bg: #0a0a12;
     --card: #10101a;
     --border: #26263c;
+    --dark-card: #10101b;
+    --dark-border: #1c1c2f;
     --text: #f2f1fa;
     --text-2: #9a98b8;
     --text-3: #5c5a78;
@@ -188,8 +190,7 @@ section {
     box-shadow: 0 20px 50px -30px rgba(0, 0, 0, 0.55);
 }
 
-.about-box h3,
-.repo-box h3 {
+section h3 {
     font-size: 20px;
     margin-bottom: 14px;
     display: flex;
@@ -197,8 +198,8 @@ section {
     gap: 10px;
 }
 
-.about-box h3 .bi,
-.repo-box h3 .bi {
+section h3 .bi,
+section h3 .bi {
     color: var(--accent-2);
     font-size: 22px;
 }
@@ -329,6 +330,28 @@ footer p {
     justify-content: center;
     column-gap: 52px;
     row-gap: 30px;
+}
+
+.github-box {
+    width: 100%;
+    padding: 20px;
+    background: var(--dark-card);
+    border: 1px solid var(--dark-border);
+    margin: 10px;
+    border-radius: var(--radius);
+    margin-right: -1px;
+}
+
+.small-text {
+    color: #64648c;
+}
+
+.commit-message {
+    margin-top: 10px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #a9a9c9;
+    word-break: break-word;
 }
 
 @media (max-width: 736px) {
